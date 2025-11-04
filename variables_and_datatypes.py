@@ -1,5 +1,4 @@
 **Day 1: Variables, Data Types, and Input/Output**
-"""
 
 # variables_and_datatypes.py
 
@@ -28,15 +27,9 @@ city = input("Enter your city: ")
 print(f"Hello {name} from {city}!")
 
 
-🧠 Concepts learned:
-
-Print statement
-
+🧠 Concepts learned: Print statement
 Variables
-
 Data types (str, int, float, bool)
-
 Type checking
-
 User input
 
